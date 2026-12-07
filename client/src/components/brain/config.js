@@ -1,0 +1,16 @@
+export const cfg = {
+  desktop: 460,
+  mobile: 300,
+  gap: 0.055,
+  separation: 0.115,
+  background: "#0b0d11",
+  blue: "#7cb7ff",
+  teal: "#6fd4d0",
+  seedInterval: 0.82,
+  refractory: 1.3,
+  propagation: 0.54,
+  travelSpeed: 1.65,
+  fade: 0.48,
+  maxPulses: 160,
+  rotation: 0.28,
+};
